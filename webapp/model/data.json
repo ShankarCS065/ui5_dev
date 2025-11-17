@@ -1,0 +1,88 @@
+{
+    "empid":"",
+    "empname":"",
+    "empdesig":"",
+    "empskill":"",
+    "empemail":"",
+    "empphone":"",
+    "aRelations":[{
+            "relation":"Mother"
+        }, {
+            "relation":"Father"
+        }, {
+            "relation":"Sister"
+        }, {
+            "relation":"Brother"
+        }, {
+            "relation":"Aunt"
+        }, {
+            "relation":"uncle"
+        }
+
+    ],
+    "aLanguages":[{
+        "language":"Hindi"
+    },{
+        "language":"English"
+    },{
+        "language":"Telgu"
+    },
+    {
+        "language":"Tamil"
+    },{
+        "language":"kanada"
+    },{
+        "language":"malayalam"
+    }
+],
+"aGender":[{
+    "gender":"Male"
+},{
+    "gender":"Female"
+}
+],
+"aEmployees":[{
+    "empid":"100001",
+    "empname":"Shankar",
+    "empdesig":"SDE",
+    "empskill":"java",
+    "empemail":"shankar@gmail.com",
+    "emploc":"hyderabad"
+},{
+    "empid":"100002",
+    "empname":"krash",
+    "empdesig":"SDE",
+    "empskill":"java",
+    "empemail":"krash@gmail.com",
+    "emploc":"hyderabad"
+},{
+    "empid":"100003",
+    "empname":"shivam",
+    "empdesig":"SDE",
+    "empskill":"java",
+    "empemail":"shivam@gmail.com",
+    "emploc":"hyderabad"
+},{
+    "empid":"100004",
+    "empname":"suman",
+    "empdesig":"SDE",
+    "empskill":"java",
+    "empemail":"suman@gmail.com",
+    "emploc":"hyderabad"
+},{
+    "empid":"100005",
+    "empname":"puja",
+    "empdesig":"SDE",
+    "empskill":"java",
+    "empemail":"puja@gmail.com",
+    "emploc":"hyderabad"
+},{
+    "empid":"100006",
+    "empname":"medha",
+    "empdesig":"SDE",
+    "empskill":"java",
+    "empemail":"medha@gmail.com",
+    "emploc":"hyderabad"
+}
+]
+}

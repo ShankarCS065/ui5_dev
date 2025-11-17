@@ -1,0 +1,70 @@
+<mvc:View controllerName="learnui5shankar.controller.second"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m" xmlns:f="sap.ui.layout.form" displayBlock="true">
+    <Page id="second" title="i am Second view" showNavButton="true" navButtonPress="onBack" >
+    <content>
+
+    <!-- <f:SimpleForm id="sf_ids" title="Employee Information" editable="false" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="4" emptySpanM="4">
+      <f:content> -->
+
+      <!-- for property binding -->
+      <!-- <Label id="emp_id1s" text="Employee Id" required="true" ></Label>
+      <Text id="idTxtEmpId" text="{/empid}"></Text>
+      <Label id="emp_id2s" text="Employee Name" required="true"></Label>
+      <Text id="idTxtEmpName" text = "{/empname}" ></Text> 
+      <Label id="emp_id3s" text="Employee Designation" required="true"></Label>
+      <Text id="idTxtEmpDesig" text="{/empdesig}"></Text>  
+      <Label id="emp_id4s" text="Employee Skill" required="true"></Label>
+      <Text id="idTxtEmpSkill" text="{/empskill}"></Text> 
+      <Label id="emp_id5s" text="Employee Email" required="true"></Label>
+      <Text id="idTxtEmpEmail" text="{/empemail}"></Text> 
+      <Label id="emp_id6s" text="Employee Phone" required="true"></Label>
+      <Text id="idTxtEmpPhone" text="{/empphone}"></Text>  -->
+
+
+     <!-- object header -->
+      
+      <ObjectHeader title="{empname}" number="{empid}" numberUnit="{empdesig}">
+           <attributes>
+        <ObjectAttribute title="Skill" text="{empskill}"></ObjectAttribute>
+        <ObjectAttribute  title="Email" text="{empemail}"></ObjectAttribute>
+    </attributes>
+    <statuses >
+       <ObjectStatus  text="{emploc}"></ObjectStatus>
+    </statuses>
+      </ObjectHeader>
+
+     <IconTabBar>
+     <items>
+         <IconTabFilter icon="sap-icon://hint" >
+         <f:SimpleForm id="sf_ids" title="Employee Information" editable="false" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="4" emptySpanM="4">
+      <f:content>
+
+      <!-- //element binding -->
+      <Label id="emp_id1s" text="Employee Id" required="true" ></Label>
+      <Text id="idTxtEmpId" text="{empid}"></Text>
+      <Label id="emp_id2s" text="Employee Name" required="true"></Label>
+      <Text id="idTxtEmpName" text = "{empname}" ></Text> 
+      <Label id="emp_id3s" text="Employee Designation" required="true"></Label>
+      <Text id="idTxtEmpDesig" text="{empdesig}"></Text>  
+      <Label id="emp_id4s" text="Employee Skill" required="true"></Label>
+      <Text id="idTxtEmpSkill" text="{empskill}"></Text> 
+      <Label id="emp_id5s" text="Employee Email" required="true"></Label>
+      <Text id="idTxtEmpEmail" text="{empemail}"></Text> 
+      <Label id="emp_id6s" text="Employee location" required="true"></Label>
+      <Text id="idTxtEmpPhone" text="{emploc}"></Text> 
+
+      </f:content>
+    </f:SimpleForm>
+
+    </IconTabFilter>
+     </items>
+     </IconTabBar>
+
+  
+  <!-- </f:content>
+    </f:SimpleForm> -->
+
+    </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,15 @@
+/* Enter your custom styles here */
+
+.mytextcolor{
+    color:red;
+}
+.mytextfont{
+    font-size:20px;
+    font-style: italic;
+}
+.mybackgroundcolor{
+    background-color: green;
+}
+.mybackgroundimage{
+    background-image: url('../images/OIP.webp');
+}

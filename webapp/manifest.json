@@ -1,0 +1,112 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "learnui5shankar",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "fallbackLocale": "en",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.19.1",
+      "toolsId": "19471353-9c53-4db4-859c-c586bb01d3cc"
+    }
+  },
+  "sap.ui": { 
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.141.1",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "learnui5shankar.i18n.i18n"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "learnui5shankar.view",
+        "async": true,
+        "viewPath": "learnui5shankar.view"
+      },
+      "routes": [
+        {
+          "name": "Routefirst",
+          "pattern": "",
+          "target": [
+            "Targetfirst"
+          ]
+        },
+        {
+          "name": "Routesecond",
+          "pattern": "secondview/{Index}",
+          "target": [
+            "Targetsecond"
+          ]
+        }
+      ],
+      "targets": {
+        "Targetfirst": {
+          "id": "first",
+          "name": "first",
+          "viewLevel": 1
+        },
+        "Targetsecond" :{
+          "id": "second",
+          "name" : "second",
+          "viewLevel": 2
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "learnui5shankar.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

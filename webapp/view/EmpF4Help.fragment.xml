@@ -1,0 +1,48 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns="sap.m" >
+    <Dialog title="Select an Employee">
+    <Table id="idlistemp" items="{/aEmployees}" headerText="STO360Employee" mode="SingleSelectMaster" selectionChange="onSelEmpFromF4Help">
+        <headerToolbar>
+         <Toolbar >
+             <Text text="STO360Employee" class="sapMH3FontSize"></Text>
+             <ToolbarSpacer ></ToolbarSpacer>
+             <SearchField width="30%" liveChange="OnSearchEmp"></SearchField>
+             <Button icon="sap-icon://sort-ascending" press="sortAsc"></Button>
+             <Button icon="sap-icon://sort-descending" press="sortDesc"></Button>
+         </Toolbar>
+    </headerToolbar>
+    <columns>
+    <Column >
+     <Text text="Employee ID"></Text>
+    </Column>
+    <Column >
+     <Text text="Employee Name"></Text>
+    </Column>
+    <Column >
+     <Text text="Employee Designation"></Text>
+    </Column>
+    <Column >
+     <Text text="Employee Skill"></Text>
+    </Column>
+    <Column >
+     <Text text="Employee Location"></Text>
+    </Column>
+    </columns>
+
+    <items>
+    <ColumnListItem>
+      <cells>
+        <Text text="{empid}"></Text>
+        <Text text="{empname}"></Text>
+        <Text text="{empdesig}"></Text>
+        <Text text="{empskill}"></Text>
+        <Text text="{emploc}"></Text>
+      </cells>
+      </ColumnListItem>
+    </items>
+    </Table>
+
+     <endButton>
+      <Button text="close" press="onClose"></Button>
+     </endButton>
+    </Dialog>
+</core:FragmentDefinition>

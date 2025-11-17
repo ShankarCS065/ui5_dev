@@ -1,0 +1,325 @@
+<mvc:View controllerName="learnui5shankar.controller.first"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m" xmlns:l="sap.ui.layout"  xmlns:I="sap.ui.layout.Grid" xmlns:f="sap.ui.layout.form" displayBlock="true">
+    <Page id="first" title="i am first view" >
+        <!-- <Page id="first" title="i am first view" class="mybackgroundcolor mybackgroundimage" > -->
+
+    <content>
+    
+    <f:SimpleForm id="sf_id" title="Employee Information" editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="4" emptySpanM="4">
+      <f:content>
+      <Label  text="Select Employee Id" required="true" ></Label>
+      <Input id="idIpEmpId" showValueHelp="true" valueHelpRequest="onF4HelpPress" ></Input>
+      </f:content>
+    </f:SimpleForm> 
+
+
+
+
+    <!-- <Table id="idlistemp" items="{/aEmployees}" headerText="STO360Employee" mode="SingleSelectMaster" selectionChange="onSelEmp">
+        <headerToolbar>
+         <Toolbar >
+             <Text text="STO360Employee" class="sapMH3FontSize"></Text>
+             <ToolbarSpacer ></ToolbarSpacer>
+             <SearchField width="30%" liveChange="OnSearchEmp"></SearchField>
+             <Button icon="sap-icon://sort-ascending" press="sortAsc"></Button>
+             <Button icon="sap-icon://sort-descending" press="sortDesc"></Button>
+         </Toolbar>
+    </headerToolbar>
+    <columns>
+    <Column >
+     <Text text="Employee ID"></Text>
+    </Column>
+    <Column >
+     <Text text="Employee Name"></Text>
+    </Column>
+    <Column >
+     <Text text="Employee Designation"></Text>
+    </Column>
+    <Column >
+     <Text text="Employee Skill"></Text>
+    </Column>
+    <Column >
+     <Text text="Employee Location"></Text>
+    </Column>
+    </columns>
+
+    <items>
+    <ColumnListItem>
+      <cells>
+        <Text text="{empid}"></Text>
+        <Text text="{empname}"></Text>
+        <Text text="{empdesig}"></Text>
+        <Text text="{empskill}"></Text>
+        <Text text="{emploc}"></Text>
+      </cells>
+      </ColumnListItem>
+    </items>
+    </Table>
+ -->
+
+
+    <!-- <List id="idlistemp" items="{/aEmployees}" headerText="STO360Employee" mode="SingleSelectMaster" selectionChange="onSelEmp"> -->
+   <!-- <List id="idlistemp" items="{/aEmployees}" mode="SingleSelectMaster" selectionChange="onSelEmp">
+    <headerToolbar>
+         <Toolbar >
+             <Text text="STO360Employee" class="sapMH3FontSize"></Text>
+             <ToolbarSpacer ></ToolbarSpacer>
+             <SearchField width="30%" liveChange="OnSearchEmp"></SearchField>
+             <Button icon="sap-icon://sort-ascending" press="sortAsc"></Button>
+             <Button icon="sap-icon://sort-descending" press="sortDesc"></Button>
+         </Toolbar>
+    </headerToolbar>
+    <ObjectListItem id="obiempnameid" title="{empname}" number="{empid}" numberUnit="empdesig">
+    <attributes>
+        <ObjectAttribute id="objaskillid" title="Skill" text="{empskill}"></ObjectAttribute>
+        <ObjectAttribute id="objaemailid" title="Email" text="{empemail}"></ObjectAttribute>
+    </attributes>
+    <firstStatus >
+       <ObjectStatus id = "objsemplocid" text="{emploc}"></ObjectStatus>
+    </firstStatus>
+    </ObjectListItem>
+    </List> -->
+
+    
+
+
+
+    <!-- <f:SimpleForm id="sf_id" title="Employee Information" editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="4" emptySpanM="4">
+      <f:content>
+         <Label id="lblid" text="select the relationship"></Label>
+         <Select id="slt" items="{/aRelations}" change="onSelRelation">
+         <core:Item id="itmid" text="{relation}"></core:Item>
+         </Select>
+
+         <Label id="lblcmb" text="select the relationship in combo"></Label>
+         <ComboBox id ="cmbid" items="{/aRelations}" selectionChange="onSelRelCB">
+           <core:Item id="itmcmb" text="{relation}"></core:Item>
+         </ComboBox>
+
+         <Label id="lblmcb" text="select the languages you know"></Label>
+        <MultiComboBox id ="mcbid" items="{/aLanguages}" selectionFinish="onSelLangs">
+           <core:Item id="itmmc" text="{language}"></core:Item>
+         </MultiComboBox>
+
+         <Label id="lblrbgid" text="select your gender"></Label>
+         <RadioButtonGroup id="rbgid" buttons="{/aGender}" columns="2" select="onSelGender">
+         <RadioButton id="rbid" text="{gender}"></RadioButton>
+         </RadioButtonGroup>
+
+         <Label id="lblcbid" text="are you married.?"></Label>
+         <CheckBox id="cbid" select="onSelChB" ></CheckBox>
+         
+    </f:content>
+    </f:SimpleForm> 
+ -->
+
+     <!-- <f:SimpleForm id="sf_id" title="Employee Information" editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="4" emptySpanM="4">
+      <f:content>
+      <Label id="emp_id1" text="Employee Id" required="true" ></Label>
+      <Input id="idIpEmpId" value="{/empid}"></Input>
+      <Label id="emp_id2" text="Employee Name" required="true"></Label>
+      <Input id="idIpEmpName" value = "{/empname}" maxLength="20"></Input> 
+      <Label id="emp_id3" text="Employee Designation" required="true"></Label>
+      <Input id="idIpEmpDesig" value="{/empdesig}"></Input>  
+      <Label id="emp_id4" text="Employee Skill" required="true"></Label>
+      <Input id="idIpEmpSkill" value="{/empskill}"></Input> 
+      <Label id="emp_id5" text="Employee Email" required="true"></Label>
+      <Input id="idIpEmpEmail" value="{/empemail}"></Input> 
+      <Label id="emp_id6" text="Employee Phone" required="true"></Label>
+      <Input id="idIpEmpPhone" value="{/empphone}"></Input> 
+      </f:content>
+    </f:SimpleForm>  -->
+  
+   <!-- <ObjectHeader id="oh_id" title="Washing Machine" number="30000" numberUnit="INR" backgroundDesign="Solid">
+      <attributes>
+       <ObjectAttribute id="oa_id1" title="Material Id" text="MAT003"></ObjectAttribute>
+       <ObjectAttribute id="oa_id2" title="Material description" text="Fully automatic"></ObjectAttribute>
+      </attributes>
+      <statuses>
+      <ObjectStatus id="os_id" text="Approved"></ObjectStatus>
+      </statuses>
+   </ObjectHeader>
+
+   <IconTabBar id="ictb_id" >
+   <items>
+   <IconTabFilter id="ictf_id" icon="sap-icon://hint">
+
+       <f:SimpleForm id="sf_id" title="Employee Information" editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="4" emptySpanM="4">
+      <f:content>
+      <core:Title id="tle_id1" text="Basic Information"></core:Title>
+      <Label id="emp_id1" text="Employee Id" ></Label>
+      <Input id="in1"></Input>
+      <Label id="emp_id2" text="Employee Name"></Label>
+      <Input id="in2"></Input> 
+      <Label id="emp_id3" text="Employee Designation"></Label>
+      <Input id="in3"></Input>  
+      <core:Title id="tle_id2" text="Contact Information"></core:Title>
+      <Label id="emp_id4" text="Employee Skill"></Label>
+      <Input id="in4"></Input> 
+      <Label id="emp_id5" text="Employee Email"></Label>
+      <Input id="in5"></Input> 
+      <Label id="emp_id6" text="Employee Phone"></Label>
+      <Input id="in6"></Input> 
+      </f:content>
+    </f:SimpleForm>
+
+   </IconTabFilter>
+
+   <IconTabFilter id="ictf_id1" icon="sap-icon://notes"></IconTabFilter>
+   <IconTabFilter id="ictf_id2" icon="sap-icon://call"></IconTabFilter>
+   <IconTabFilter id="ictf-id3" icon = "sap-icon://save"></IconTabFilter>
+   </items>
+   </IconTabBar>
+  
+ -->
+
+
+
+<!-- 
+    <f:SimpleForm id="sf_id" title="Employee Information" editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="4" emptySpanM="4">
+      <f:content>
+      <core:Title id="tle_id1" text="Basic Information"></core:Title>
+      <Label id="emp_id1" text="Employee Id" ></Label>
+      <Input id="in1"></Input>
+      <Label id="emp_id2" text="Employee Name"></Label>
+      <Input id="in2"></Input> 
+      <Label id="emp_id3" text="Employee Designation"></Label>
+      <Input id="in3"></Input>  
+      <core:Title id="tle_id2" text="Contact Information"></core:Title>
+      <Label id="emp_id4" text="Employee Skill"></Label>
+      <Input id="in4"></Input> 
+      <Label id="emp_id5" text="Employee Email"></Label>
+      <Input id="in5"></Input> 
+      <Label id="emp_id6" text="Employee Phone"></Label>
+      <Input id="in6"></Input> 
+      </f:content>
+    </f:SimpleForm>
+ -->
+
+
+    <!-- <Panel id="panel_id" headerText="Employee Information">
+     <l:Grid id="gd_fid" vSpacing="0" > 
+     <l:content>
+         <Label id="lbl_empid1" text="Employee Id">
+         <layoutData>
+         <l:GridData id="gd_l1" span="L3 M3"></l:GridData>
+         </layoutData>
+         </Label>
+        <Input id="in_id2">
+        <layoutData>
+        <l:GridData id="gd_inid2" span="L3 M3"></l:GridData>
+        </layoutData>
+        </Input>
+
+        <Label id="lbl_empnameid" text="Employee Name">
+        <layoutData>
+        <l:GridData id="gd_l3" span="L3 M3"></l:GridData>
+        </layoutData>
+        </Label>
+        <Input id="in_id3">
+        <layoutData>
+        <l:GridData id="gd_inid3" span="L3 M3"></l:GridData>
+        </layoutData>
+        </Input>
+
+        <Label id="lbl_empid4" text="Employee Designation">
+        <layoutData>
+        <l:GridData id="gd_l4" span="L3 M3"></l:GridData>
+        </layoutData>
+        </Label>
+        <Input id="in_id5">
+        <layoutData>
+        <l:GridData id="gd_inid5" span="L3 M3"></l:GridData>
+        </layoutData>
+        </Input>
+
+        <Label id="lbl_empid6" text="Employee Skill">
+        <layoutData>
+        <l:GridData id="gd_l6" span="L3 M3"></l:GridData>
+        </layoutData>
+        </Label>
+        <Input id="in_id6">
+        <layoutData>
+        <l:GridData id="gd_inid6" span="L3 M3"></l:GridData>
+        </layoutData>
+        </Input>
+
+        <Label id="lbl_empid7" text="Employee Email">
+        <layoutData>
+        <l:GridData id="gd_l7" span="L3 M3"></l:GridData>
+        </layoutData>
+        </Label>
+        <Input id="in_id7">
+        <layoutData>
+        <l:GridData id="gd_inid7" span="L3 M3"></l:GridData>
+        </layoutData>
+        </Input>
+
+        <Label id="lbl_empid" text="Employee Phone">
+        <layoutData>
+        <l:GridData id="gd_l" span="L3 M3"></l:GridData>
+        </layoutData>
+        </Label>
+        <Input id="in_id1">
+        <layoutData>
+        <l:GridData id="gd_inid" span="L3 M3"></l:GridData>
+        </layoutData>
+        </Input>
+     </l:content>
+     </l:Grid>
+</Panel> -->
+
+
+    <!-- <FlexBox id="flex_b" justifyContent="Center" alignItems="Center" height="100%">
+    <VBox id="vboxc"> -->
+       <!-- <Label id="lbtxtlogin" text="Login" design="Bold" ></Label> -->
+       <!-- <Label id="lbtxtuser" text ="UserName" design = "Bold" class="sapUiSmallMarginTop mytextcolor mytextfont"></Label>
+       <Input id="inflduser" width="400px" type="Email"></Input>
+       <Label id="lbtxtpsw" text="Password" design="Bold" class="mytextcolor mytextfont"></Label>
+       <Input id="infldpsw" width="400px" type="Password"></Input>
+  
+       <Button id="btnlogin" text="Login" width="400px" type="Emphasized"></Button>
+      
+
+
+    </VBox> -->
+    <!-- <Button id="flex_btn" text="flexDemo"></Button> -->
+    <!-- </FlexBox> -->
+     
+     <!-- <VBox id="vbox_btn" >
+     <Button id="btnvfirst" text="button1" type="Emphasized"></Button>
+     <Button id= "btnvsecond" text="button2" type="Emphasized"></Button>
+     <Button id ="btnvthird" text="button3" type="Emphasized"></Button>
+    </VBox>
+    <HBox id="hbox_btn" >
+     <Button id="btnhfirst" text="button1" type="Emphasized"></Button>
+     <Button id= "btnhsecond" text="button2" type="Emphasized"></Button>
+     <Button id ="btnhthird" text="button3" type="Emphasized"></Button>
+    </HBox> -->
+
+
+      <!-- <Text id="idTxtMsg" text="Welcome to SAPUI5" class = "sapMH3FontSize" textAlign="Center" width="100%"></Text>
+      <Label id="idLblName" text="Enter your name" class="sapUiSmallMargin" required="true" design="Bold"></Label>
+      <Input id="idIpName" width="30%" value="" placeholder="enter name" maxLength="10"></Input>
+       -->
+
+
+
+<!-- 
+      <Label id="idLblAlign" text="Enter Alignment" class="sapUiSmallMargin" required="true" design="Bold"></Label>
+      <Input id="idIpAlign" width="30%" value="" placeholder="enter alignment" maxLength="10"></Input> -->
+
+    </content>
+    <footer>
+    <Bar id="idbar">
+    <contentRight>
+    <!-- <Button id="idBtnHide" text="Hide" press= "OnHide" type="Emphasized"></Button> -->
+     <Button id="idBtnPrev" text="Preview" press="onPreview" type="Emphasized"></Button>
+     <Button id="idBtnSub" text="Submit" press="onSubmit" type="Emphasized"></Button>
+    </contentRight>
+    </Bar>
+    </footer>
+    </Page>
+</mvc:View>
